@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Portfolio | NAD-SHARP Industrial Services Limited</title>
+  <meta name="description" content="Browse completed aluminum, POP &amp; ceiling, furniture, and general contracting projects by NAD-SHARP Industrial Services Limited in Port Harcourt, Rivers State, Nigeria.">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="top-bar">
+    <div class="container d-flex align-items-center justify-content-between flex-wrap py-2">
+      <a href="index.html" class="logo-text text-decoration-none">
+        <img src="images/logo.png" alt="NAD-SHARP Industrial Services Limited" class="site-logo">
+      </a>
+
+      <div class="top-bar-info d-none d-lg-flex">
+        <div class="info-item">
+          <i class="bi bi-telephone-fill"></i>
+          <div>
+            <span class="label">CUSTOMER SUPPORT &amp; SALES</span>
+            <span class="value">0802 607 4283</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="bi bi-clock-fill"></i>
+          <div>
+            <span class="label">WORKING TIME</span>
+            <span class="value">Mon - Sat : 08:00 - 18:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="top-bar-icons d-none d-lg-flex align-items-center">
+        <i class="bi bi-search"></i>
+        <a href="mailto:nadsharp@gmail.com" class="text-decoration-none"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MAIN NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg main-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-lg-none" href="index.html">NAD-SHARP</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">HOME</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="services.html" data-bs-toggle="dropdown">OUR SERVICES</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="services.html#aluminum">Aluminum Profile &amp; Accessories</a></li>
+              <li><a class="dropdown-item" href="services.html#pop">POP &amp; Ceiling</a></li>
+              <li><a class="dropdown-item" href="services.html#tiles-doors-windows">Tiles, Doors &amp; Windows</a></li>
+              <li><a class="dropdown-item" href="services.html#furniture-shower">Furniture &amp; Shower Cubicles</a></li>
+              <li><a class="dropdown-item" href="services.html#pool">Swimming Pool Construction</a></li>
+              <li><a class="dropdown-item" href="services.html#carpentry-masonry">Carpentry &amp; Masonry</a></li>
+              <li><a class="dropdown-item" href="services.html#general-contracting">General Contracting</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="portfolio.html">PORTFOLIO</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">ABOUT US</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">CONTACT US</a>
+          </li>
+        </ul>
+      </div>
+
+      <a href="contact.html" class="btn-quote">REQUEST A QUOTE</a>
+    </div>
+  </nav>
+
+  <!-- ============ PAGE BANNER ============ -->
+  <div class="page-banner">
+    <div class="container">
+      <h1>Our Portfolio</h1>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Portfolio</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ============ PORTFOLIO GRID ============ -->
+  <section class="portfolio-section">
+    <div class="container">
+      <h2 class="section-title text-white">FEATURED WORKS</h2>
+      <p class="section-subtitle" style="color:#c3c8db;">A look at completed aluminum, POP, tiling, furniture, pool and contracting projects.</p>
+
+      <ul class="portfolio-filter" id="portfolioFilter">
+        <li><button class="filter-btn active" data-filter="all">All</button></li>
+        <li><button class="filter-btn" data-filter="aluminum">Aluminum</button></li>
+        <li><button class="filter-btn" data-filter="pop">POP &amp; Ceiling</button></li>
+        <li><button class="filter-btn" data-filter="furniture">Furniture &amp; Interiors</button></li>
+        <li><button class="filter-btn" data-filter="contracting">General Contracting</button></li>
+      </ul>
+
+      <div class="row g-3 portfolio-grid portfolio-page-grid">
+
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="aluminum">
+          <div class="portfolio-card" style="background-image:url('images/portfolio-aluminum-windows.jpg');">
+            <div class="portfolio-overlay">
+              <span class="category">ALUMINUM</span>
+              <h5>Aluminum Sliding Windows &amp; Doors</h5>
+              <span class="location">Port Harcourt, Rivers State</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="pop">
+          <div class="portfolio-card" style="background-image:url('images/portfolio-pop-ceiling.jpg');">
+            <div class="portfolio-overlay">
+              <span class="category">POP &amp; CEILING</span>
+              <h5>POP Ceiling &amp; Lighting Design</h5>
+              <span class="location">Port Harcourt, Rivers State</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="furniture">
+          <div class="portfolio-card" style="background-image:url('images/portfolio-kitchen-wardrobe.jpg');">
+            <div class="portfolio-overlay">
+              <span class="category">FURNITURE</span>
+              <h5>Modern Kitchen &amp; Wardrobe</h5>
+              <span class="location">Port Harcourt, Rivers State</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="contracting">
+          <div class="portfolio-card" style="background-image:url('images/portfolio-house-renovation.jpg');">
+            <div class="portfolio-overlay">
+              <span class="category">GENERAL CONTRACTING</span>
+              <h5>Family House Renovation</h5>
+              <span class="location">Rivers State, Nigeria</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="aluminum">
+          <div class="portfolio-card" style="background-image:url('images/portfolio-office-partitioning.jpg');">
+            <div class="portfolio-overlay">
+              <span class="category">ALUMINUM</span>
+              <h5>Office Aluminum Partitioning</h5>
+              <span class="location">Port Harcourt, Rivers State</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="furniture">
+          <div class="portfolio-card" style="background-image:url('images/portfolio-shower-cubicle.jpg');">
+            <div class="portfolio-overlay">
+              <span class="category">FURNITURE</span>
+              <h5>Shower Cubicle Installation</h5>
+              <span class="location">Port Harcourt, Rivers State</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 portfolio-item" data-category="contracting">
+          <div class="portfolio-card" style="background-image:url('images/portfolio-swimming-pool.jpg');">
+            <div class="portfolio-overlay">
+              <span class="category">GENERAL CONTRACTING</span>
+              <h5>Swimming Pool Construction</h5>
+              <span class="location">Rivers State, Nigeria</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BANNER ============ -->
+  <section class="contact-card mx-3 mx-md-5 my-5" style="border-radius:24px;">
+    <div class="row align-items-center g-3">
+      <div class="col-lg-8 text-center text-lg-start">
+        <h3 class="contact-card-title text-lg-start mb-2">Like What You See?</h3>
+        <p class="mb-0" style="color:#c3c8db;">Let's add your project to this list. Reach out and tell us what you're building.</p>
+      </div>
+      <div class="col-lg-4 text-center text-lg-end">
+        <a href="contact.html" class="btn-send">Get in Touch <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h4 class="footer-logo">NAD-SHARP <span>Industrial Services Limited</span></h4>
+          <p>RC: 7028638. We deliver aluminum, POP, tiling, furniture, pool and general contracting solutions across Rivers State, Nigeria.</p>
+          <div class="social-icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/2348026074283" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6>Our Services</h6>
+          <ul class="footer-links">
+            <li><a href="services.html#aluminum">Aluminum Profile &amp; Accessories</a></li>
+            <li><a href="services.html#tiles-doors-windows">POP, Tiles, Doors &amp; Windows</a></li>
+            <li><a href="services.html#furniture-shower">Furniture &amp; Shower Cubicle</a></li>
+            <li><a href="services.html#pool">Pool, Carpentry &amp; Masonry</a></li>
+            <li><a href="services.html#general-contracting">General Contracting</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6>Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-4">
+          <h6>Contact Us</h6>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt-fill"></i> No. 121 Rukpokwo Eneka Road, beside Mosque, Port Harcourt, Rivers State, Nigeria.</li>
+            <li><i class="bi bi-telephone-fill"></i> 0802 607 4283, 0814 069 0628</li>
+            <li><i class="bi bi-envelope-fill"></i> nadsharp@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container d-flex flex-wrap justify-content-between py-3">
+        <p class="mb-0">&copy; <span id="year"></span> NAD-SHARP Industrial Services Limited. All Rights Reserved.</p>
+        <p class="mb-0">RC: 7028638</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top"><i class="bi bi-chevron-up"></i><br>TOP</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

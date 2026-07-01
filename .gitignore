@@ -1,0 +1,15 @@
+# Node (used locally for preview only)
+node_modules/
+package.json
+package-lock.json
+
+# Preview/test scripts
+.preview-*.js
+.debug-*.js
+
+# Temp screenshots
+*.png
+!images/*.png
+
+# Claude internal
+.claude/
